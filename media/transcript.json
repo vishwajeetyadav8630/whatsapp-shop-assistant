@@ -1,0 +1,110 @@
+{
+  "turns": [
+    {
+      "user": "Namaste, rate kya hai?",
+      "bot": [
+        "Sharma Sweets menu:\nKaju Katli - ₹720 per kg\nMotichoor Laddu - ₹420 per kg\nGulab Jamun - ₹380 per kg\nSoan Papdi - ₹320 per kg\nRasgulla - ₹360 per kg\nFestive Box (1 kg assorted) - ₹850 per box",
+        "Minimum order ₹250."
+      ],
+      "order": null
+    },
+    {
+      "user": "Delivery charge kitna hai?",
+      "bot": [
+        "Haan, 8 km tak delivery hai.",
+        "Charge ₹50 hai, ₹500 se upar free.",
+        "Aaj ka order 7:00 PM tak hi same day jaayega."
+      ],
+      "order": null
+    },
+    {
+      "user": "2 kg kaju katli aur 1 kg motichoor laddu order karna hai",
+      "bot": [
+        "Note kar liya:\n2 x Kaju Katli (₹1,440)\n1 x Motichoor Laddu (₹420)",
+        "Total ₹1,860.",
+        "Aapka naam bata dijiye."
+      ],
+      "order": null
+    },
+    {
+      "user": "Rakesh Verma",
+      "bot": [
+        "Dhanyavaad Rakesh Verma ji. Order confirm karne ke liye aapka mobile number bata dijiye."
+      ],
+      "order": null
+    },
+    {
+      "user": "9876543210",
+      "bot": [
+        "Order note ho gaya:\n2 x Kaju Katli (₹1,440)\n1 x Motichoor Laddu (₹420)",
+        "Items: ₹1,860\nDelivery: free\nTotal: ₹1,860",
+        "Sharma Sweets aapko 9876543210 par call karke confirm karega. Payment: Cash on delivery ya UPI."
+      ],
+      "order": {
+        "at": "2026-12-14T10:45:04.254Z",
+        "name": "Rakesh Verma",
+        "phone": "9876543210",
+        "items": [
+          {
+            "item": "Kaju Katli",
+            "qty": 2,
+            "price": 720
+          },
+          {
+            "item": "Motichoor Laddu",
+            "qty": 1,
+            "price": 420
+          }
+        ],
+        "itemsTotal": 1860,
+        "deliveryFee": 0,
+        "total": 1860
+      }
+    },
+    {
+      "user": "Shaadi ka catering bhi karte ho?",
+      "bot": [
+        "Ye sawaal main pakka nahi bata pa raha, isliye dukaandaar ko bhej diya hai.",
+        "Rate, timing, delivery, pata ya order - inme se kuch poochhna ho to bata dijiye."
+      ],
+      "order": null
+    }
+  ],
+  "orders": [
+    {
+      "at": "2026-12-14T10:45:04.254Z",
+      "name": "Rakesh Verma",
+      "phone": "9876543210",
+      "items": [
+        {
+          "item": "Kaju Katli",
+          "qty": 2,
+          "price": 720
+        },
+        {
+          "item": "Motichoor Laddu",
+          "qty": 1,
+          "price": 420
+        }
+      ],
+      "itemsTotal": 1860,
+      "deliveryFee": 0,
+      "total": 1860
+    },
+    {
+      "at": "2026-12-14T10:45:04.259Z",
+      "name": "Meena Sharma",
+      "phone": "9812345670",
+      "items": [
+        {
+          "item": "Soan Papdi",
+          "qty": 1,
+          "price": 320
+        }
+      ],
+      "itemsTotal": 320,
+      "deliveryFee": 50,
+      "total": 370
+    }
+  ]
+}

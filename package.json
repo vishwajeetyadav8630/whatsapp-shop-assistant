@@ -1,0 +1,15 @@
+{
+  "name": "whatsapp-shop-assistant",
+  "version": "1.0.0",
+  "description": "A WhatsApp assistant for a small shop: answers price, timing, delivery and address questions from the shop's own details, and takes orders.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

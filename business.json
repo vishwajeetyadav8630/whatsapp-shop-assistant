@@ -1,0 +1,26 @@
+{
+  "name": "Sharma Sweets",
+  "type": "Mithai shop",
+  "hours": "9:00 AM to 9:30 PM, Monday to Sunday",
+  "address": "Shop 12, Sadar Bazar, Sambhal, Uttar Pradesh 243727",
+  "phone": "+91 93899 10749",
+  "delivery": {
+    "available": true,
+    "radiusKm": 8,
+    "fee": 50,
+    "freeAbove": 500,
+    "sameDay": true,
+    "cutoff": "7:00 PM"
+  },
+  "payment": ["Cash on delivery", "UPI"],
+  "minOrder": 250,
+  "notes": "Festival boxes need one day notice.",
+  "menu": [
+    { "item": "Kaju Katli", "price": 720, "unit": "per kg" },
+    { "item": "Motichoor Laddu", "price": 420, "unit": "per kg" },
+    { "item": "Gulab Jamun", "price": 380, "unit": "per kg" },
+    { "item": "Soan Papdi", "price": 320, "unit": "per kg" },
+    { "item": "Rasgulla", "price": 360, "unit": "per kg" },
+    { "item": "Festive Box (1 kg assorted)", "price": 850, "unit": "per box" }
+  ]
+}
