@@ -16,6 +16,8 @@ The demo is the "Sharma Sweets" sample shop. Every message in the screenshots an
 
 ## See it working
 
+![Demo in action](media/demo.gif)
+
 - **60-second demo video:** [`media/demo.mp4`](media/demo.mp4) (GIF version: [`media/demo.gif`](media/demo.gif))
 - **Screenshots:** above, and in [`screenshots/`](screenshots)
 - **Live chat on your own menu:** ask me and I will set one up on your rates, usually the same day
